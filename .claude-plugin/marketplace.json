@@ -1,0 +1,5 @@
+{
+  "name": "salom-nozim",
+  "owner": { "name": "nozimhojiyev-beep" },
+  "plugins": [{ "name": "salom-nozim", "source": "./" }]
+}
